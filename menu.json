@@ -1,42 +1,7 @@
 {
-  "generated_at": "2026-12-07T23:41:51.213357+00:00",
+  "generated_at": "2026-12-08T21:50:31.705500+00:00",
   "schools": {
     "Lincoln Hall": {
-      "2026-11-30": {
-        "Lunch": [
-          {
-            "alt": false,
-            "featured": true,
-            "name": "All Beef Hot Dog (H)",
-            "type": "Entr\u00e9e"
-          },
-          {
-            "alt": false,
-            "name": "Cajun Seasoned French Fries",
-            "type": "Vegetable"
-          },
-          {
-            "alt": false,
-            "name": "Homemade Rice Pudding",
-            "type": "Dessert"
-          },
-          {
-            "alt": true,
-            "name": "Bagel Option (K)(H)",
-            "type": "Entr\u00e9e"
-          },
-          {
-            "alt": true,
-            "name": "Chef Salad W/Chicken (H) Option",
-            "type": "Entr\u00e9e"
-          },
-          {
-            "alt": true,
-            "name": "Protein Box Option (H)",
-            "type": "Entr\u00e9e"
-          }
-        ]
-      },
       "2026-12-01": {
         "Lunch": [
           {
