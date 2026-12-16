@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T07:28:31.407523+00:00",
+  "generated_at": "2026-12-16T04:41:53.198048+00:00",
   "schools": {
     "Lincoln Hall": {
       "2026-12-01": {
@@ -594,6 +594,306 @@
             "featured": true,
             "name": "Winter Break",
             "type": ""
+          }
+        ]
+      },
+      "2027-01-04": {
+        "Lunch": [
+          {
+            "alt": false,
+            "featured": true,
+            "name": "Pete's Ground Beef(H)Homemade Chili",
+            "type": "Entr\u00e9e"
+          },
+          {
+            "alt": false,
+            "name": "Seasonal Fruit",
+            "type": "Fruit"
+          },
+          {
+            "alt": false,
+            "name": "Crackers",
+            "type": "Grain"
+          },
+          {
+            "alt": false,
+            "name": "Doritos",
+            "type": "Grain"
+          },
+          {
+            "alt": true,
+            "name": "Bagel Option (K)(H)",
+            "type": "Entr\u00e9e"
+          },
+          {
+            "alt": true,
+            "name": "Chef Salad W/Chicken (H) Option",
+            "type": "Entr\u00e9e"
+          },
+          {
+            "alt": true,
+            "name": "Protein Box Option (H)",
+            "type": "Entr\u00e9e"
+          }
+        ]
+      },
+      "2027-01-05": {
+        "Lunch": [
+          {
+            "alt": false,
+            "featured": true,
+            "name": "Mandarin Orange Chicken",
+            "type": "Entr\u00e9e"
+          },
+          {
+            "alt": false,
+            "name": "Seasonal Fruit",
+            "type": "Fruit"
+          },
+          {
+            "alt": false,
+            "name": "Fried Rice",
+            "type": "Grain"
+          },
+          {
+            "alt": false,
+            "name": "Fortune Cookie",
+            "type": "Dessert"
+          },
+          {
+            "alt": true,
+            "name": "Bagel Option (K)(H)",
+            "type": "Entr\u00e9e"
+          },
+          {
+            "alt": true,
+            "name": "Chef Salad W/Chicken (H) Option",
+            "type": "Entr\u00e9e"
+          },
+          {
+            "alt": true,
+            "name": "Protein Box Option (H)",
+            "type": "Entr\u00e9e"
+          }
+        ]
+      },
+      "2027-01-06": {
+        "Lunch": [
+          {
+            "alt": false,
+            "featured": true,
+            "name": "Alfredo Penne Rigatoni  (V)",
+            "type": "Entr\u00e9e"
+          },
+          {
+            "alt": false,
+            "name": "Honey Butter Carrots",
+            "type": "Vegetable"
+          },
+          {
+            "alt": false,
+            "name": "Seasonal Fruit",
+            "type": "Fruit"
+          },
+          {
+            "alt": false,
+            "name": "Garlic Bread W/ EVOO",
+            "type": "Grain"
+          },
+          {
+            "alt": true,
+            "name": "Bagel Option (K)(H)",
+            "type": "Entr\u00e9e"
+          },
+          {
+            "alt": true,
+            "name": "Chef Salad W/Chicken (H) Option",
+            "type": "Entr\u00e9e"
+          },
+          {
+            "alt": true,
+            "name": "Protein Box Option (H)",
+            "type": "Entr\u00e9e"
+          }
+        ]
+      },
+      "2027-01-07": {
+        "Lunch": [
+          {
+            "alt": false,
+            "featured": true,
+            "name": "All Beef Hamburger (H)",
+            "type": "Entr\u00e9e"
+          },
+          {
+            "alt": false,
+            "name": "Cajun Seasoned French Fries",
+            "type": "Vegetable"
+          },
+          {
+            "alt": false,
+            "name": "Seasonal Fruit",
+            "type": "Fruit"
+          },
+          {
+            "alt": true,
+            "name": "Bagel Option (K)(H)",
+            "type": "Entr\u00e9e"
+          },
+          {
+            "alt": true,
+            "name": "Chef Salad W/Chicken (H) Option",
+            "type": "Entr\u00e9e"
+          },
+          {
+            "alt": true,
+            "name": "Protein Box Option (H)",
+            "type": "Entr\u00e9e"
+          }
+        ]
+      },
+      "2027-01-08": {
+        "Lunch": [
+          {
+            "alt": false,
+            "featured": true,
+            "name": "Lincolnwood Cheese \"Pete\"zza(V)",
+            "type": "Entr\u00e9e"
+          },
+          {
+            "alt": false,
+            "name": "Seasonal Fruit",
+            "type": "Fruit"
+          },
+          {
+            "alt": false,
+            "name": "Greek Broccoli Pasta Salad",
+            "type": "Grain"
+          },
+          {
+            "alt": true,
+            "name": "Bagel Option (K)(H)",
+            "type": "Entr\u00e9e"
+          },
+          {
+            "alt": true,
+            "name": "Chef Salad W/Chicken (H) Option",
+            "type": "Entr\u00e9e"
+          },
+          {
+            "alt": true,
+            "name": "Protein Box Option (H)",
+            "type": "Entr\u00e9e"
+          }
+        ]
+      },
+      "2027-01-11": {
+        "Lunch": [
+          {
+            "alt": false,
+            "featured": true,
+            "name": "Beef (H) Taco Salad",
+            "type": "Entr\u00e9e"
+          },
+          {
+            "alt": false,
+            "name": "Seasonal Fruit",
+            "type": "Fruit"
+          },
+          {
+            "alt": false,
+            "name": "Spanish Rice",
+            "type": "Grain"
+          },
+          {
+            "alt": false,
+            "name": "Cinnamon Churro",
+            "type": "Dessert"
+          },
+          {
+            "alt": true,
+            "name": "Bagel Option (K)(H)",
+            "type": "Entr\u00e9e"
+          },
+          {
+            "alt": true,
+            "name": "Chef Salad W/Chicken (H) Option",
+            "type": "Entr\u00e9e"
+          },
+          {
+            "alt": true,
+            "name": "Protein Box Option (H)",
+            "type": "Entr\u00e9e"
+          }
+        ]
+      },
+      "2027-01-12": {
+        "Lunch": [
+          {
+            "alt": false,
+            "featured": true,
+            "name": "Grilled Cheese (V)",
+            "type": "Entr\u00e9e"
+          },
+          {
+            "alt": false,
+            "name": "Homemade Tomato Basil  Soup (v)",
+            "type": "Vegetable"
+          },
+          {
+            "alt": false,
+            "name": "Seasonal Fruit",
+            "type": "Fruit"
+          },
+          {
+            "alt": true,
+            "name": "Bagel Option (K)(H)",
+            "type": "Entr\u00e9e"
+          },
+          {
+            "alt": true,
+            "name": "Chef Salad W/Chicken (H) Option",
+            "type": "Entr\u00e9e"
+          },
+          {
+            "alt": true,
+            "name": "Protein Box Option (H)",
+            "type": "Entr\u00e9e"
+          }
+        ]
+      },
+      "2027-01-13": {
+        "Lunch": [
+          {
+            "alt": false,
+            "featured": true,
+            "name": "Burger (H)(V) PlantBased",
+            "type": "Entr\u00e9e"
+          },
+          {
+            "alt": false,
+            "name": "Tator Tots",
+            "type": "Vegetable"
+          },
+          {
+            "alt": false,
+            "name": "Seasonal Fruit",
+            "type": "Fruit"
+          },
+          {
+            "alt": true,
+            "name": "Bagel Option (K)(H)",
+            "type": "Entr\u00e9e"
+          },
+          {
+            "alt": true,
+            "name": "Chef Salad W/Chicken (H) Option",
+            "type": "Entr\u00e9e"
+          },
+          {
+            "alt": true,
+            "name": "Protein Box Option (H)",
+            "type": "Entr\u00e9e"
           }
         ]
       }
